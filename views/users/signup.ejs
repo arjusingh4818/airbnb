@@ -1,0 +1,30 @@
+<% layout("/layouts/boilerplate") %> <%=success %>
+<head>
+  <!-- Bootstrap 5 via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="row mt-3">
+  <div class="col-8 offset-2">
+    <h3>new user registration</h3>
+    <form method="post" action="/signup" class="needs-validation" novalidate>
+        <div class="mb-3"> 
+            <label for="username" class="form-label">enter username</label>
+            <input  name="username" type="text" class="form-control" required>
+            <div class="valid-feedback">please enter a valid username</div>
+        </div>
+         <div class="mb-3"> 
+            <label for="email" class="form-label">enter email</label>
+            <input  name="email" type="email" class="form-control" required>
+             <div class="valid-feedback">please enter a valid emailid</div>
+         </div>
+         <div class="mb-3"> 
+            <label for="password" class="form-label">enter password</label>
+           <input  name="password" type="password" class="form-control" required>
+           <div class="valid-feedback">please enter a valid password</div>
+        </div>
+        <button type="submit">signup</button>
+    </form>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
